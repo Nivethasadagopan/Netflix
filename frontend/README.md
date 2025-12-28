@@ -1,16 +1,121 @@
-# React + Vite
+A responsive, Netflix-inspired login system built with React (Vite) and Node.js  (Express).
+This project replicates the login experience of Netflix, integrating frontend validation, backend authentication, and full-stack API communication.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Live Demo
+Frontend (Vercel): https://netflix-2gys.vercel.app/
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+📌 Features
+🔐 Authentication
+Email + Password login
 
-## Expanding the ESLint configuration
+Frontend validation (empty fields, error messages)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Backend mock credential check (no database)
+
+Redirect to protected Dashboard on success
+
+🎨 UI/UX
+Netflix-style login screen
+
+Responsive layout
+
+Tailwind CSS styling
+
+Clean error handling
+
+🧱 Tech Stack
+Layer	Tools
+Frontend	React, Vite, Axios, Tailwind CSS
+Backend	Node.js, Express, bcryptjs, JWT
+Deployment	Vercel (frontend), Render (backend)
+📂 Project Structure
+Code
+Netflix/
+├── backend/
+│   ├── server.js
+│   ├── .env
+│   └── package.json
+└── frontend/
+    ├── src/
+    │   ├── pages/
+    │   ├── components/
+    │   ├── api/
+    │   └── assets/
+    ├── index.html
+    ├── package.json
+    ├── tailwind.config.js
+    └── vite.config.js
+⚙️ Setup Instructions
+🖥 Backend (Render)
+bash
+cd backend
+npm install
+Create .env:
+
+env
+JWT_SECRET=your_secret_key
+PORT=5000
+TMDB_API_KEY=your_tmdb_api_key
+Start server:
+
+bash
+npm start
+🌐 Frontend (Vercel)
+bash
+cd frontend
+npm install
+npm run dev
+Update src/api/api.js:
+
+js
+baseURL: "https://your-backend-url.onrender.com/api"
+🚀 Deployment Guide
+Backend → Render
+Push backend/ to GitHub
+
+Create new Web Service on Render
+
+Set:
+
+Build command: npm install
+
+Start command: npm start
+
+Root directory: backend
+
+Add environment variables
+
+Deploy
+
+Frontend → Vercel
+Push frontend/ to GitHub
+
+Import project on Vercel
+
+Set:
+
+Root directory: frontend
+
+Build command: npm run build
+
+Output directory: dist
+
+Deploy
+
+
+
+📚 Reference UI Inspiration
+Netflix Login
+
+
+
+👩‍💻 Author
+Nivetha Suresh  
+Full‑Stack Developer | Ireland
+Passionate about clean UI, resilient backend logic, and full-stack integration.
+
+🏁 Outcome
+✅ A fully functional login flow with frontend validation, backend integration, and protected routing — deployed and accessible online.
